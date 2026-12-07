@@ -23,8 +23,7 @@ translation of them, not published French norms.
 
 ## Analyse
 
-```
-python analyze.py <dossier des fichiers .xpd> <dossier de sortie>
-```
+Open `analyse.ipynb` (Jupyter or VS Code), set the data folder and the output
+folder in its first code cell, then run the cells in order.
 
 Writes, for each graph, a `.csv` with the plotted values and a `.png` image.

@@ -6,7 +6,7 @@ associates of one word that is NOT in the list (bed, rest, awake... for
 "sleep"). The participant studies half of the lists, then takes a recognition
 test. Paper result (Table 2): the missing word of a studied list is called
 "old" as often as words that were really shown (.72 to .81 against .65 to
-.79), and far more often than the missing word of a non-studied list (.16).
+.79), and far more often than the words of a non-studied list (.11 to .16).
 
 Run:  python false_memory.py        (add --dev for a windowed test run)
 The first screen asks for the language: French, or English (the paper's lists).
@@ -31,8 +31,8 @@ NOT from the paper (check before collecting data):
 - The paper played the words on a tape recorder; here they are shown on screen.
 - Shorter session (version 2, set in docs/material.json): each person gets 8 of
   the 12 lists, drawn at random (4 studied, 4 not), the first 12 words of each
-  list (Experiment 2 used 15; Experiment 1 of the same paper used 12) and 1 s
-  per word (the paper: about 1.5 s). The paper used 24 lists (16 studied) and
+  list (Experiment 2 used 15; Experiment 1 of the same paper used 12), and
+  1.5 s per word as in version 1 (the paper: about 1.5 s). The paper used 24 lists (16 studied) and
   2 min of recall or arithmetic after each list; here no task between lists.
   Version 1 (12 lists of 15 words, 6 studied, 1.5 s) gave 48 test words instead of 32.
 - The paper's test also asked for remember / know judgements; here old / new only.

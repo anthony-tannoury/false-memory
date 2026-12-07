@@ -1,2 +1,4 @@
 expyriment
 matplotlib
+notebook
+scipy
